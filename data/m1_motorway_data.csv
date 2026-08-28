@@ -1,0 +1,55 @@
+S.No,Date,Day_Type,Time_Category,Junction,Region,NB_Speed_mph,SB_Speed_mph,Avg_speed,Notes
+1,2026-04-20,Weekday,Morning,J6A,London/Hertfordshire (Heathrow),67,67,67,None
+2,2026-04-20,Weekday,Afternoon,J6A,London/Hertfordshire (Heathrow),67,70,68.5,None
+3,2026-04-20,Weekday,Evening,J6A,London/Hertfordshire (Heathrow),39,70,54.5,None
+4,2026-04-18,Weekend,Morning,J6A,London/Hertfordshire (Heathrow),68,70,69,None
+5,2026-04-18,Weekend,Afternoon,J6A,London/Hertfordshire (Heathrow),61,47,54,None
+6,2026-04-18,Weekend,Evening,J6A,London/Hertfordshire (Heathrow),65,70,67.5,None
+7,2026-04-20,Weekday,Morning,J11A,Bedfordshire (Dunstable),59,19,39,Unconfirmed Roadworks (SB)
+8,2026-04-20,Weekday,Afternoon,J11A,Bedfordshire (Dunstable),56,31,43.5,Unconfirmed Roadworks (NB); Incident (SB)
+9,2026-04-20,Weekday,Evening,J11A,Bedfordshire (Dunstable),58,57,57.5,Unconfirmed Roadworks (NB)
+10,2026-04-18,Weekend,Morning,J11A,Bedfordshire (Dunstable),57,57,57,Unconfirmed Roadworks (NB)
+11,2026-04-18,Weekend,Afternoon,J11A,Bedfordshire (Dunstable),58,58,58,Unconfirmed Roadworks (NB)
+12,2026-04-18,Weekend,Evening,J11A,Bedfordshire (Dunstable),59,58,58.5,Unconfirmed Roadworks (SB)
+13,2026-04-20,Weekday,Morning,J16,East Midlands (Northampton),66,68,67,None
+14,2026-04-20,Weekday,Afternoon,J16,East Midlands (Northampton),70,66,68,None
+15,2026-04-20,Weekday,Evening,J16,East Midlands (Northampton),67,63,65,None
+16,2026-04-18,Weekend,Morning,J16,East Midlands (Northampton),66,68,67,None
+17,2026-04-18,Weekend,Afternoon,J16,East Midlands (Northampton),69,70,69.5,None
+18,2026-04-18,Weekend,Evening,J16,East Midlands (Northampton),69,70,69.5,None
+19,2026-04-20,Weekday,Morning,J21A,East Midlands (Leicester),62,45,53.5,None
+20,2026-04-20,Weekday,Afternoon,J21A,East Midlands (Leicester),61,58,59.5,None
+21,2026-04-20,Weekday,Evening,J21A,East Midlands (Leicester),64,62,63,None
+22,2026-04-18,Weekend,Morning,J21A,East Midlands (Leicester),64,65,64.5,None
+23,2026-04-18,Weekend,Afternoon,J21A,East Midlands (Leicester),66,67,66.5,None
+24,2026-04-18,Weekend,Evening,J21A,East Midlands (Leicester),63,70,66.5,None
+25,2026-04-20,Weekday,Morning,J25,East Midlands (Nottingham/Derby),66,65,65.5,None
+26,2026-04-20,Weekday,Afternoon,J25,East Midlands (Nottingham/Derby),66,68,67,None
+27,2026-04-20,Weekday,Evening,J25,East Midlands (Nottingham/Derby),65,70,67.5,None
+28,2026-04-18,Weekend,Morning,J25,East Midlands (Nottingham/Derby),68,68,68,None
+29,2026-04-18,Weekend,Afternoon,J25,East Midlands (Nottingham/Derby),67,70,68.5,None
+30,2026-04-18,Weekend,Evening,J25,East Midlands (Nottingham/Derby),70,68,69,None
+31,2026-04-20,Weekday,Morning,J30,Yorkshire (Sheffield),65,64,64.5,Unconfirmed Roadworks (SB)
+32,2026-04-20,Weekday,Afternoon,J30,Yorkshire (Sheffield),64,54,59,Unconfirmed Roadworks (NB)
+33,2026-04-20,Weekday,Evening,J30,Yorkshire (Sheffield),69,63,66,Unconfirmed Roadworks (NB)
+34,2026-04-18,Weekend,Morning,J30,Yorkshire (Sheffield),67,69,68,Unconfirmed Roadworks (NB)
+35,2026-04-18,Weekend,Afternoon,J30,Yorkshire (Sheffield),67,70,68.5,Unconfirmed Roadworks (NB)
+36,2026-04-18,Weekend,Evening,J30,Yorkshire (Sheffield),70,69,69.5,Unconfirmed Roadworks (SB)
+37,2026-04-20,Weekday,Morning,J35A,Yorkshire (Chapeltown),65,66,65.5,None
+38,2026-04-20,Weekday,Afternoon,J35A,Yorkshire (Chapeltown),62,63,62.5,None
+39,2026-04-20,Weekday,Evening,J35A,Yorkshire (Chapeltown),67,65,66,None
+40,2026-04-18,Weekend,Morning,J35A,Yorkshire (Chapeltown),69,68,68.5,None
+41,2026-04-18,Weekend,Afternoon,J35A,Yorkshire (Chapeltown),70,70,70,None
+42,2026-04-18,Weekend,Evening,J35A,Yorkshire (Chapeltown),70,70,70,None
+43,2026-04-20,Weekday,Morning,J41,Yorkshire (Wakefield),62,64,63,None
+44,2026-04-20,Weekday,Afternoon,J41,Yorkshire (Wakefield),63,66,64.5,None
+45,2026-04-20,Weekday,Evening,J41,Yorkshire (Wakefield),65,67,66,None
+46,2026-04-18,Weekend,Morning,J41,Yorkshire (Wakefield),67,69,68,None
+47,2026-04-18,Weekend,Afternoon,J41,Yorkshire (Wakefield),67,69,68,None
+48,2026-04-18,Weekend,Evening,J41,Yorkshire (Wakefield),67,68,67.5,None
+49,2026-04-20,Weekday,Morning,J48,Yorkshire (Leeds / A1(M) Interchange),37,70,53.5,None
+50,2026-04-20,Weekday,Afternoon,J48,Yorkshire (Leeds / A1(M) Interchange),55,64,59.5,None
+51,2026-04-20,Weekday,Evening,J48,Yorkshire (Leeds / A1(M) Interchange),57,68,62.5,None
+52,2026-04-18,Weekend,Morning,J48,Yorkshire (Leeds / A1(M) Interchange),57,69,63,None
+53,2026-04-18,Weekend,Afternoon,J48,Yorkshire (Leeds / A1(M) Interchange),56,70,63,None
+54,2026-04-18,Weekend,Evening,J48,Yorkshire (Leeds / A1(M) Interchange),59,67,63,None
